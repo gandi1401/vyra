@@ -1,10 +1,10 @@
+
 {
   "name": "vyra-android",
   "version": "1.0.0",
   "private": true,
-  "description": "VYRA Android short drama app",
   "scripts": {
-    "build": "echo Static app ready"
+    "build": "echo VYRA Android"
   },
   "dependencies": {
     "@capacitor/android": "6.2.1",
