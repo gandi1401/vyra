@@ -1,62 +1,245 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <meta name="theme-color" content="#090b13">
+<meta name="description" content="VYRA - Stories That Move You. Nikmati drama pendek pilihan.">
 <title>VYRA - Stories That Move You</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#090b13;color:white;font-family:Arial,sans-serif}
-header{padding:18px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #25283a}
-.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#00e5d4,#8c42ff);display:grid;place-items:center;font-size:25px;font-weight:bold}
-header h2{margin:0;font-size:23px;letter-spacing:2px}
-header small{color:#a6a9bd}
-main{padding:18px}
-.hero{padding:25px 20px;border-radius:22px;background:linear-gradient(130deg,#123b45,#302052);margin-bottom:25px}
-.hero h1{font-size:29px;margin:0 0 10px}
-.hero p{color:#d0d2e0;line-height:1.5}
-.tag{color:#00e5d4;font-weight:bold}
-h3{margin-top:25px}
-.categories{display:flex;gap:9px;overflow:auto;padding-bottom:8px}
-.categories span{white-space:nowrap;background:#202337;padding:10px 15px;border-radius:20px;font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.drama{background:#171a29;border-radius:15px;overflow:hidden}
-.poster{height:155px;background:linear-gradient(145deg,#542a75,#132e50);display:grid;place-items:center;font-size:42px}
-.drama h4{margin:10px 10px 5px}
-.drama p{margin:0 10px 12px;color:#aeb1c5;font-size:12px}
-nav{position:fixed;bottom:0;left:0;right:0;background:#111421;border-top:1px solid #292d40;display:flex;justify-content:space-around;padding:14px 4px}
-nav span{font-size:12px;color:#c6c8d8}
-footer{height:75px}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #090b13;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER DAN LOGO */
+header {
+  padding: 15px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #25283a;
+  background: #090b13;
+}
+
+.brand-logo {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  max-height: 115px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+/* KONTEN UTAMA */
+main {
+  padding: 18px;
+  padding-bottom: 95px;
+}
+
+/* BANNER UTAMA */
+.hero {
+  padding: 25px 20px;
+  border-radius: 22px;
+  background: linear-gradient(130deg, #123b45, #302052);
+  margin-bottom: 25px;
+  border: 1px solid #34334f;
+}
+
+.tag {
+  color: #00e5d4;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 27px;
+  line-height: 1.25;
+  margin: 12px 0 10px;
+}
+
+.hero p {
+  color: #d0d2e0;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+/* JUDUL */
+h3 {
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* KATEGORI */
+.categories {
+  display: flex;
+  gap: 9px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+
+.categories::-webkit-scrollbar {
+  display: none;
+}
+
+.categories span {
+  white-space: nowrap;
+  background: #202337;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #e4e5f0;
+}
+
+/* DAFTAR DRAMA */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.drama {
+  background: #171a29;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #292d40;
+}
+
+.poster {
+  height: 155px;
+  background: linear-gradient(145deg, #542a75, #132e50);
+  display: grid;
+  place-items: center;
+  font-size: 42px;
+}
+
+.drama h4 {
+  margin: 10px 10px 5px;
+  font-size: 14px;
+}
+
+.drama p {
+  margin: 0 10px 12px;
+  color: #aeb1c5;
+  font-size: 12px;
+}
+
+/* NAVIGASI BAWAH */
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #111421;
+  border-top: 1px solid #292d40;
+  display: flex;
+  justify-content: space-around;
+  padding: 14px 4px;
+  padding-bottom: max(14px, env(safe-area-inset-bottom));
+  z-index: 10;
+}
+
+nav span {
+  font-size: 12px;
+  color: #c6c8d8;
+  text-align: center;
+}
+
+/* RESPONSIF */
+@media (max-width: 360px) {
+  .brand-logo {
+    max-width: 290px;
+  }
+
+  .hero h1 {
+    font-size: 23px;
+  }
+
+  .poster {
+    height: 135px;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<img src="assets/vyra-logo.png"
-     alt="VYRA Stories That Move You"
-     class="brand-logo">
+  <img
+    src="assets/vyra-logo.png"
+    alt="VYRA Stories That Move You"
+    class="brand-logo"
+  >
 </header>
-  
+
 <main>
+
 <section class="hero">
-<div class="tag">VYRA ORIGINAL</div>
-<h1>Cerita yang Menggerakkan Hati.</h1>
-<p>Nikmati drama pendek pilihan dalam satu aplikasi.</p>
+  <div class="tag">VYRA ORIGINAL</div>
+  <h1>Cerita yang Menggerakkan Hati.</h1>
+  <p>Nikmati drama pendek pilihan dalam satu aplikasi.</p>
 </section>
+
 <h3>Kategori</h3>
+
 <div class="categories">
-<span>Semua</span><span>Romansa</span><span>Keluarga</span><span>Misteri</span><span>Komedi</span>
+  <span>Semua</span>
+  <span>Romansa</span>
+  <span>Keluarga</span>
+  <span>Misteri</span>
+  <span>Komedi</span>
+  <span>Balas Dendam</span>
 </div>
+
 <h3>Drama Pilihan</h3>
+
 <div class="grid">
-<div class="drama"><div class="poster">❤️</div><h4>Cinta Terlarang</h4><p>Drama Romansa</p></div>
-<div class="drama"><div class="poster">🌙</div><h4>Rahasia Malam</h4><p>Misteri</p></div>
-<div class="drama"><div class="poster">👑</div><h4>Ratu Kembali</h4><p>Balas Dendam</p></div>
-<div class="drama"><div class="poster">🏡</div><h4>Rumah Terakhir</h4><p>Keluarga</p></div>
+
+  <div class="drama">
+    <div class="poster">❤️</div>
+    <h4>Cinta Terlarang</h4>
+    <p>Drama Romansa</p>
+  </div>
+
+  <div class="drama">
+    <div class="poster">🌙</div>
+    <h4>Rahasia Malam</h4>
+    <p>Misteri</p>
+  </div>
+
+  <div class="drama">
+    <div class="poster">👑</div>
+    <h4>Ratu Kembali</h4>
+    <p>Balas Dendam</p>
+  </div>
+
+  <div class="drama">
+    <div class="poster">🏡</div>
+    <h4>Rumah Terakhir</h4>
+    <p>Keluarga</p>
+  </div>
+
 </div>
-<footer></footer>
+
 </main>
-<nav><span>⌂ Beranda</span><span>♡ Koleksi</span><span>◷ Riwayat</span><span>♙ Profil</span></nav>
+
+<nav>
+  <span>⌂<br>Beranda</span>
+  <span>♡<br>Koleksi</span>
+  <span>◷<br>Riwayat</span>
+  <span>♙<br>Profil</span>
+</nav>
+
 </body>
-</html>
+     </html>
