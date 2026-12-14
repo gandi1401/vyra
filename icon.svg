@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="v" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35ffd0"/><stop offset=".48" stop-color="#00bde8"/><stop offset="1" stop-color="#a52cff"/></linearGradient>
+ <linearGradient id="film" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38ffd0"/><stop offset=".55" stop-color="#00bce8"/><stop offset="1" stop-color="#c52cff"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="#080b16"/>
+<path d="M95 100 H205 L270 260 L355 100 H455 L310 405 Q285 450 250 405Z" fill="url(#v)"/>
+<path d="M70 290 C145 185 380 185 440 260 C480 310 395 365 285 370 C180 375 95 350 70 320" fill="none" stroke="url(#film)" stroke-width="25" stroke-linecap="round"/>
+<g fill="#080b16">
+ <rect x="86" y="285" width="20" height="27" rx="3" transform="rotate(-22 86 285)"/>
+ <rect x="145" y="250" width="20" height="27" rx="3" transform="rotate(-10 145 250)"/>
+ <rect x="210" y="238" width="20" height="27" rx="3"/>
+ <rect x="275" y="240" width="20" height="27" rx="3"/>
+ <rect x="340" y="250" width="20" height="27" rx="3" transform="rotate(10 340 250)"/>
+ <rect x="395" y="275" width="20" height="27" rx="3" transform="rotate(22 395 275)"/>
+</g>
+<path d="M230 190 Q220 183 220 202 V300 Q220 317 237 307 L320 260 Q337 250 320 240Z" fill="#fff"/>
+</svg>
