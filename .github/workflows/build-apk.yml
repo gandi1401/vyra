@@ -29,8 +29,28 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Install pembuat ikon
+        run: npm install --no-save sharp @capacitor/assets
+
       - name: Buat proyek Android
         run: npx cap add android
+
+      - name: Buat gambar ikon VYRA
+        run: |
+          mkdir -p assets
+          node -e "
+          const sharp = require('sharp');
+          const fs = require('fs');
+          const svg = fs.readFileSync('www/assets/icon.svg');
+          sharp(svg)
+            .resize(1024, 1024)
+            .png()
+            .toFile('assets/icon-only.png')
+            .then(() => console.log('Ikon VYRA berhasil dibuat'));
+          "
+
+      - name: Pasang ikon Android
+        run: npx capacitor-assets generate --android
 
       - name: Sinkronisasi Android
         run: npx cap sync android
